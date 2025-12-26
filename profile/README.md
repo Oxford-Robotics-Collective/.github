@@ -1,6 +1,6 @@
 # 👋 Hi there
 
-Welcome to the **Oxford College of Engineering and Management – Electronics & Programming Collective**.
+Welcome to the **Oxford Robotics Collective**.
 
 This repository is a shared space for students to **store, organize, and collaborate on Arduino and other programming projects** developed during labs, workshops, hackathons, and self-initiated learning.
 
